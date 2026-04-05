@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import 'tailwindcss';
+ 
+body{
+   font-family: "Roboto";
+   background-color: rgba(0, 0, 0, 0.833)
+}
+
+.container{
+ @apply mx-auto max-w-227.5;
+}
+li{
+  list-style: none;
+}
